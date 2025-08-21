@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Noah Khomer - Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- ============================================ -->
+    <!--                    Hero                      -->
+    <!-- ============================================ -->
+
+    <section id="hero-1785">
+        <div class="cs-container">
+            <div class="cs-content">
+                <span class="cs-topper">Portfolio Project</span>
+                <h1 class="cs-title">Noah Khomer</h1>
+                <p class="cs-text">
+                    A modern, responsive Snake game built with HTML5 Canvas, CSS3, and JavaScript. 
+                    Demonstrates frontend development skills, game development concepts, and responsive design principles.
+                </p>
+                <div class="cs-button-group">
+                    <a href="https://github.com/noahkhomer18" target="_blank" class="cs-button-solid cs-button1">GitHub</a>
+                    <a href="https://www.linkedin.com/in/noah-k-19a935342/" target="_blank" class="cs-button-solid cs-button2">LinkedIn</a>
+                    <a href="https://www.noah-khomer.com/" target="_blank" class="cs-button-solid cs-button4">Portfolio</a>
+                    <a href="#snake-game" class="cs-button-solid cs-button3">Play Game</a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Background Image -->
+        <picture class="cs-background">
+            <source media="(max-width: 600px)" srcset="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80">
+            <source media="(min-width: 601px)" srcset="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2000&q=80">
+            <img loading="lazy" decoding="async" src="https://images.unsplash.com/photo-1517077304055-6e89abbf09b0?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=2000&q=80" alt="Technology and coding background" width="1920" height="1200" aria-hidden="true">
+        </picture>
+
+        <img class="cs-graphic" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Graphics/white-splatter2.svg" alt="graphic" height="161" width="1920" loading="lazy" decoding="async">
+        <img class="cs-graphic cs-graphic-dark" src="https://csimg.nyc3.cdn.digitaloceanspaces.com/Images/Graphics/dark-mode-splatter2.svg" alt="graphic" height="161" width="1920" loading="lazy" decoding="async">
+    </section>
+
+    <!-- ============================================ -->
+    <!--                 Snake Game                  -->
+    <!-- ============================================ -->
+
+    <section id="snake-game" class="game-section">
+        <div class="cs-container">
+            <div class="cs-content">
+                <span class="cs-topper">Game Built By Noah</span>
+                <h2 class="cs-title">Snake Game</h2>
+                <p class="cs-text">
+                    A modern, responsive Snake game built with HTML5 Canvas, CSS3, and JavaScript. 
+                    Demonstrates frontend development skills, game development concepts, and responsive design principles.
+                </p>
+            </div>
+            
+            <div class="game-container">
+                <div class="score-board">
+                    <span>Score: <span id="score">0</span></span>
+                    <span>High Score: <span id="highScore">0</span></span>
+                </div>
+                <canvas id="gameCanvas" width="400" height="400"></canvas>
+                <div class="controls">
+                    <div class="button-group">
+                        <button id="startBtn">Start Game</button>
+                        <button id="pauseBtn">Pause</button>
+                    </div>
+                    <p class="instructions">Use arrow keys or WASD to move</p>
+                    <p class="touch-instructions">Tap and swipe on the game area to control the snake</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- ============================================ -->
+    <!--                 About Me                   -->
+    <!-- ============================================ -->
+
+    <section id="about-me" class="about-section">
+        <div class="cs-container">
+            <div class="cs-content">
+                <span class="cs-topper">About Me</span>
+                <p class="cs-text">
+                    I'm a passionate developer and project manager with a background in Computer Science and Business Administration. 
+                    I love building interactive projects like this Snake game and am always looking for new challenges and opportunities 
+                    to grow my skills and contribute to meaningful projects.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
+
